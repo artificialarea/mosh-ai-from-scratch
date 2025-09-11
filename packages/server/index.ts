@@ -1,6 +1,12 @@
 import express from 'express';
 import type { Request, Response } from 'express';
+import dotenv from 'dotenv';
 
+// Load environment variables from .env file
+dotenv.config();
+
+// Create an Express application
+// https://expressjs.com/en/starter/hello-world.html
 const app = express();
 const port = process.env.PORT || 3000;
 
